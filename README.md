@@ -62,7 +62,7 @@ I'm always open to meaningful conversations — whether it's about a technical c
 |---|---|
 | **LinkedIn** | [RAFALIMANANA Ranto H.](https://www.linkedin.com/in/ranto-rafalimanana-78a00b299/) |
 | **Email** | [ranto.rafalimanana.2@gmail.com](mailto:ranto.rafalimanana.2@gmail.com) |
-| **Portfolio** | [ranto-rafalimanana.vercel.app](https://ranto-rafalimanana.vercel.app/) |
+| **Portfolio** | [ranto.is-a.dev](https://ranto.is-a.dev) |
 
 ---
 
