@@ -1,12 +1,12 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=99999999&color=58A6FF&center=true&vCenter=true&width=700&height=60&repeat=false&lines=RAFALIMANANA+Ranto+Handraina)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=99999999&color=58A6FF&center=true&vCenter=true&width=700&height=60&repeat=false&lines=RAFALIMANANA+Ranto+Handraina)](https://ranto.is-a.dev)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=2500&pause=2000&color=8B949E&center=true&vCenter=true&width=700&height=40&repeat=false&lines=Full-Stack+Developer+%C2%B7+Building+scalable%2C+user-centered+web+experiences)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=2500&pause=2000&color=8B949E&center=true&vCenter=true&width=700&height=40&repeat=false&lines=Full-Stack+Developer+%C2%B7+Building+scalable%2C+user-centered+web+experiences)](https://ranto.is-a.dev)
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=A371F7&center=true&vCenter=true&width=600&lines=👋+Welcome+to+my+GitHub+profile!;I+turn+complex+problems+into+elegant+solutions.;Clean+code.+Impactful+products.+Scalable+systems.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=A371F7&center=true&vCenter=true&width=600&lines=👋+Welcome+to+my+GitHub+profile!;I+turn+complex+problems+into+elegant+solutions.;Clean+code.+Impactful+products.+Scalable+systems.)](https://ranto.is-a.dev)
 
 </div>
 
